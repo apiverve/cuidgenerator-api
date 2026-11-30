@@ -4,6 +4,6 @@ require_relative "apiverve_cuidgenerator/client"
 
 module APIVerve
   module Cuidgenerator
-    VERSION = "1.2.6"
+    VERSION = "1.2.7"
   end
 end
